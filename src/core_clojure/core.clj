@@ -4,4 +4,5 @@
   (:require [core-clojure.utils.rest]
             [core-clojure.key]
             [core-clojure.user.project]
-            [core-clojure.user.organization]))
+            [core-clojure.user.organization]
+            [core-clojure.user.api-client]))
