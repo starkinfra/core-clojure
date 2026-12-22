@@ -54,7 +54,9 @@
         access-time
         (atom (str (.getEpochSecond (Instant/now))))
         access-id
-        (str (:type user) "/" (:id user))
+        (str (:type user) "/" (:id user)
+             (when-not (empty? (str (:workspace-id user)))
+               (str "/workspace/" (:workspace-id user))))
         body
         (atom (kebab-map-to-camel-json payload))
         timeout-ms

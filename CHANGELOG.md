@@ -14,8 +14,10 @@ Given a version number MAJOR.MINOR.PATCH, increment:
 ## [Unreleased]
 ### Added
 - patch-multi function, the PATCH counterpart of post-multi, to update several resources in one request
+- ApiClient user
 ### Fixed
 - plural of resource names ending in "ch", "sh" or "x", which now take "es" (speech becomes speeches)
+- Access-Id of Organization users with a workspace, which now includes "/workspace/<id>"
 
 ## [0.2.0] - 2024-09-16
 ### Added
